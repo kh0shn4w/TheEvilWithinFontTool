@@ -1,4 +1,4 @@
-# Evil Within Font Tool
+# The Evil Within Font Tool
 
 **Author:** Ameer Xoshnaw  
 **Version:** 1.0  
